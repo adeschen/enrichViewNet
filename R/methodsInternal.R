@@ -55,8 +55,8 @@ isCytoscapeRunning <- function() {
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function,
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways.
 #'
 #' @param termIDs a \code{vector} of \code{character} strings that contains
 #' the term IDs retained for the creation of the network. This parameter is
@@ -108,7 +108,7 @@ validateCreateNetworkArguments <- function(gostObject, source, termIDs,
                 "enrichment output.")
     }
     
-    if (!is.null(query) & !is.character(query)) {
+    if (!is.null(query) && !is.character(query)) {
         stop("The \'query\' parameter must be a character string or \'NULL\'.")
     }
     
@@ -147,7 +147,7 @@ validateCreateNetworkArguments <- function(gostObject, source, termIDs,
         stop("The \'fileName\' parameter must a character string.")
     }
     
-    if (str_ends(fileName, ".cx", negate = TRUE)) {
+    if (str_ends(fileName, "\\.cx", negate=TRUE)) {
         stop("The \'fileName\' parameter must have \'.cx\' extension.")
     }
     
@@ -170,8 +170,8 @@ validateCreateNetworkArguments <- function(gostObject, source, termIDs,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways.
 #' 
 #' @param termIDs a \code{vector} of \code{character} strings that contains the
 #' term IDS retained for the creation of the network or \code{NULL}.

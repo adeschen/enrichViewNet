@@ -29,8 +29,9 @@ be passed through the \code{termIDs} parameter. The possible sources are
 "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-and "WP" for WikiPathways.  Default: "TERM_ID".}
+miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+"HP" for Human phenotype ontology and "WP" for WikiPathways. 
+Default: "TERM_ID".}
 
 \item{termIDs}{a \code{vector} of \code{character} strings that contains the
 term IDS retained for the creation of the network. Default: \code{NULL}.}
@@ -63,7 +64,7 @@ network where the selected terms and the genes that where part of the
 enrichment analysis are all represented as nodes. Edges are linking the 
 genes to their terms. The selection of the term can by specifying  the 
 source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-term IDs. The network is only generated when there is at least on 
+term IDs. The network is only generated when there is at least one 
 significant term to graph. When the enrichment analysis contains more than 
 one query, only one query can be selected to generate the network.
 }

@@ -58,4 +58,4 @@ biocViews: BiologicalQuestion,
 VignetteBuilder: knitr
 URL: https://github.com/adeschen/enrichViewNet, https://adeschen.github.io/enrichViewNet/
 BugReports: https://github.com/adeschen/enrichViewNet/issues
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.0

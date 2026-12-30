@@ -7,7 +7,7 @@
 #' enrichment analysis are all represented as nodes. Edges are linking the 
 #' genes to their terms. The selection of the term can by specifying  the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The network is only generated when there is at least on 
+#' term IDs. The network is only generated when there is at least one 
 #' significant term to graph. When the enrichment analysis contains more than 
 #' one query, only one query can be selected to generate the network.
 #' 
@@ -21,8 +21,9 @@
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID".
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID".
 #' 
 #' @param removeRoot a \code{logical} that specified if the root terms of 
 #' the selected source should be removed (when present). Default: \code{TRUE}.
@@ -126,27 +127,35 @@ createNetwork <- function(gostObject, source=c("TERM_ID", "GO:MF", "GO:CC",
         message("Preparing information for Cytoscape.")
         final <- createNetworkForCytoscape(nodeEdgeInfo=info, title=title, 
                                                 collection=collection)
-        message("Cystocape Network created.")
+        message("Cytocape Network created.")
     } else {
         message("Preparing information for generating CX JSON file.")
         json <- createCXJSONForCytoscape(nodeEdgeInfo=info, title=title) 
+        outFile <- fileName
         if (!file.exists(fileName)) {
             write(json, file=fileName, append=FALSE)
         } else {
             id <- 0
             done <- FALSE
-            shortFileName <- str_remove(fileName, ".cx$")
-            while(!done || id > 99) {
+            shortFileName <- str_remove(fileName, "\\.cx$")
+            while(!done && id < 99) {
                 id <- id + 1
                 newFileName <- paste0(shortFileName, "_",
                                         sprintf("%02d", id), ".cx")
                 if (!file.exists(newFileName)) {
                     write(json, file=newFileName, append=FALSE)
+                    outFile <- newFileName
                     done <- TRUE
                 }
             }
+            ## The file has not been created
+            if (!done) {
+                stop("Unable to create a new CX JSON file: the file name \"",
+                        fileName, "\" and its 99 numbered versions ", 
+                        "already exist.")
+            }
         }
-        message("CX JSON file \"", fileName, "\" has been created.\n")
+        message("CX JSON file \"", outFile, "\" has been created.\n")
         final <- TRUE
     }
     

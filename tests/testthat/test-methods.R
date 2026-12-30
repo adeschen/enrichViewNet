@@ -193,3 +193,43 @@ test_that("createNetwork() must return TRUE when all parameters ok and not cytos
     }
 })
 
+test_that("createNetwork() must not overwrite an existing CX file", {
+        
+    if (!isCytoscapeRunning()) {
+        tmpFile <- file.path(tempdir(), "existing_network.cx")
+        writeLines("original", tmpFile)
+        
+        newFile <- file.path(tempdir(), "existing_network_01.cx")
+                    
+        result <- createNetwork(gostObject=demoGOST, source="CORUM", 
+                    removeRoot=FALSE, fileName=tmpFile)
+                        
+        expect_true(result)
+        expect_identical(readLines(tmpFile), "original")
+        expect_true(file.exists(newFile))
+        unlink(c(tmpFile, newFile))
+    }
+})
+
+test_that("createNetwork() must return error when fileName extension is not a real .cx", {
+        
+    error_message <- "The \'fileName\' parameter must have \'.cx\' extension."
+            
+    expect_error(createNetwork(gostObject=demoGOST, source="CORUM", 
+        removeRoot=FALSE, fileName="network_cx"), error_message)
+})
+
+test_that("createNetwork() must return error when all numbered CX files already exist", {
+        
+    if (!isCytoscapeRunning()) {
+        base <- file.path(tempdir(), "full_network")
+        files <- c(paste0(base, ".cx"), 
+                    paste0(base, "_", sprintf("%02d", seq_len(99)), ".cx"))
+        file.create(files)
+                    
+        expect_error(createNetwork(gostObject=demoGOST, source="CORUM", 
+            removeRoot=FALSE, fileName=paste0(base, ".cx")), 
+                "Unable to create a new CX JSON file")
+        unlink(files)
+    }
+})

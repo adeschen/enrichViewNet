@@ -7,28 +7,36 @@ export(createEnrichMapMultiBasicAsIgraph)
 export(createEnrichMapMultiComplex)
 export(createEnrichMapMultiComplexAsIgraph)
 export(createNetwork)
-importFrom(RCy3,createNetworkFromDataFrames)
-importFrom(RCy3,cytoscapePing)
-importFrom(RCy3,setNodeColorMapping)
-importFrom(RCy3,setNodeLabelBypass)
-importFrom(RCy3,setNodeWidthMapping)
+importFrom(RCy3,
+  createNetworkFromDataFrames,
+  cytoscapePing,
+  setNodeColorMapping,
+  setNodeLabelBypass,
+  setNodeWidthMapping
+)
 importFrom(enrichplot,emapplot)
 importFrom(gprofiler2,gconvert)
-importFrom(igraph,"E<-")
-importFrom(igraph,"V<-")
-importFrom(igraph,E)
-importFrom(igraph,V)
-importFrom(igraph,add_edges)
-importFrom(igraph,add_vertices)
-importFrom(igraph,delete_edges)
-importFrom(igraph,make_empty_graph)
+importFrom(igraph,
+  "E<-",
+  "V<-",
+  E,
+  V,
+  add_edges,
+  add_vertices,
+  delete_edges,
+  make_empty_graph
+)
 importFrom(jsonlite,toJSON)
-importFrom(methods,is)
-importFrom(methods,new)
+importFrom(methods,
+  is,
+  new
+)
 importFrom(reshape2,melt)
 importFrom(strex,match_arg)
-importFrom(stringr,str_ends)
-importFrom(stringr,str_remove)
-importFrom(stringr,str_replace_all)
-importFrom(stringr,str_split)
-importFrom(stringr,str_trim)
+importFrom(stringr,
+  str_ends,
+  str_remove,
+  str_replace_all,
+  str_split,
+  str_trim
+)
