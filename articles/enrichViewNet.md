@@ -747,7 +747,7 @@ library(ggtangle)
 library(ggrepel)
 
 ## Create network for all Reactome terms
-## Minimum similarity to have a edge is set to 0.4
+## Minimum similarity to have an edge is set to 0.4
 ## Only the top 15 terms with the bestp-values are shown 
 graphReac <- createEnrichMapAsIgraph(gostObject=parentalNapaVsDMSOEnrichment, 
                     query="parental_napa_vs_DMSO", similarityCutOff=0.4,

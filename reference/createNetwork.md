@@ -5,9 +5,9 @@ where the selected terms and the genes that where part of the enrichment
 analysis are all represented as nodes. Edges are linking the genes to
 their terms. The selection of the term can by specifying the source of
 the terms (GO:MF, REAC, TF, etc.) or by listing the selected term IDs.
-The network is only generated when there is at least on significant term
-to graph. When the enrichment analysis contains more than one query,
-only one query can be selected to generate the network.
+The network is only generated when there is at least one significant
+term to graph. When the enrichment analysis contains more than one
+query, only one query can be selected to generate the network.
 
 ## Usage
 
@@ -41,8 +41,9 @@ createNetwork(
   "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene
   Ontology Cellular Component, "GO:MF" for Gene Ontology Molecular
   Function, "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC,
-  "MIRNA" for miRTarBase, "CORUM" for CORUM database, "HP" for Human
-  phenotype ontology and "WP" for WikiPathways. Default: "TERM_ID".
+  "MIRNA" for miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for
+  CORUM database, "HP" for Human phenotype ontology and "WP" for
+  WikiPathways. Default: "TERM_ID".
 
 - termIDs:
 
@@ -148,7 +149,7 @@ createNetwork(gostObject=parentalNapaVsDMSOEnrichment, source="KEGG",
 #> Unable to connect to Cytoscape. 
 #> CX JSON file will be created.
 #> Preparing information for generating CX JSON file.
-#> CX JSON file "/tmp/Rtmpfsur61/KEGG_demo.cx" has been created.
+#> CX JSON file "/tmp/Rtmp3gqXcU/KEGG_demo.cx" has been created.
 #> [1] TRUE
 
 ```
