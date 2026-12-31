@@ -31,6 +31,11 @@ suppressPackageStartupMessages({
 ## Set it globally
 options(ggrepel.max.overlaps = 100)
 
+## Figure size: drawn at 6 x 6 inches and displayed at full page width, so 
+## labels, nodes and legends appear larger (a smaller fig.width gives larger 
+## text; chunks can override these values, e.g. fig.width=6, fig.height=5)
+knitr::opts_chunk$set(fig.width=6, fig.height=6, out.width="100%")
+
 set.seed(1214)
 ```
 
