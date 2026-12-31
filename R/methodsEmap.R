@@ -5,7 +5,7 @@
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph.
 #' 
 #' @param gostObject a \code{list} corresponding to gprofiler2 enrichment 
@@ -134,7 +134,7 @@ createEnrichMap <- function(gostObject, query, source=c("TERM_ID", "GO:MF",
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph. The output is an \code{igraph}.
 #' 
 #' @param gostObject a \code{list} corresponding to gprofiler2 enrichment 
@@ -272,7 +272,7 @@ createEnrichMapAsIgraph <- function(gostObject, query, source=c("TERM_ID",
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph.
 #' 
 #' @param gostObjectList a \code{list} of \code{gprofiler2} objects that 
@@ -412,7 +412,7 @@ createEnrichMapMultiBasic <- function(gostObjectList, queryList,
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph. The output is an enrichment map in igraph format.
 #' 
 #' @param gostObjectList a \code{list} of \code{gprofiler2} objects that 
@@ -589,7 +589,7 @@ createEnrichMapMultiBasicAsIgraph <- function(gostObjectList, queryList,
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph.
 #' 
 #' @param gostObjectList a \code{list} of \code{gprofiler2} objects that 
@@ -750,7 +750,7 @@ createEnrichMapMultiComplex <- function(gostObjectList, queryInfo,
 #' @description User selected enrichment terms are used to create an enrichment 
 #' map. The selection of the term can by specifying by the 
 #' source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-#' term IDs. The map is only generated when there is at least on 
+#' term IDs. The map is only generated when there is at least one 
 #' significant term to graph.
 #' 
 #' @param gostObjectList a \code{list} of \code{gprofiler2} objects that 

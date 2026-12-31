@@ -71,7 +71,7 @@ The edges have 3 attributes: "similarity", "width", and
 User selected enrichment terms are used to create an enrichment 
 map. The selection of the term can by specifying by the 
 source of the terms (GO:MF, REAC, TF, etc.) or by listing the selected 
-term IDs. The map is only generated when there is at least on 
+term IDs. The map is only generated when there is at least one 
 significant term to graph.
 }
 \examples{

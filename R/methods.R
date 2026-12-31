@@ -127,7 +127,7 @@ createNetwork <- function(gostObject, source=c("TERM_ID", "GO:MF", "GO:CC",
         message("Preparing information for Cytoscape.")
         final <- createNetworkForCytoscape(nodeEdgeInfo=info, title=title, 
                                                 collection=collection)
-        message("Cytocape Network created.")
+        message("Cytoscape Network created.")
     } else {
         message("Preparing information for generating CX JSON file.")
         json <- createCXJSONForCytoscape(nodeEdgeInfo=info, title=title) 
