@@ -1,3 +1,17 @@
+CHANGES IN VERSION 1.13.1
+------------------------
+
+BUG FIXES AND IMPROVEMENTS
+
+    o The createNetwork() function no longer risks an infinite loop when the CX file name is already in use and 99 numbered versions of the file already exist; an error is now raised instead.
+    o The message reporting the creation of the CX file now gives the name of the file that was actually written.
+    o The ".cx" extension is now validated and removed using a regular expression where the dot is a literal dot (a file name such as "network_cx" is no longer accepted).
+    o The "HPA" source is now documented in all functions where it is accepted.
+    o New unit tests for the creation of CX files in createNetwork().
+    o Typos corrected in the documentation, messages, NEWS and vignette.
+    o The vignette acknowledgments now mention the use of Claude as an AI assistant for code review and documentation.
+
+
 CHANGES IN VERSION 1.9.4
 ------------------------
 

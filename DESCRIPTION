@@ -1,7 +1,6 @@
 Package: enrichViewNet
 Type: Package
-Version: 1.13.0
-Date: 2023-08-12
+Version: 1.13.1
 Title: From functional enrichment results to biological networks
 Description: This package enables the visualization of functional 
     enrichment results as network graphs. First the package enables the 
