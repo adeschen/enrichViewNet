@@ -593,7 +593,7 @@ when the similarity metric is high.</p>
 <span><span class="fu"><a href="../reference/createEnrichMap.html">createEnrichMap</a></span><span class="op">(</span>gostObject<span class="op">=</span><span class="va">parentalNapaVsDMSOEnrichment</span>, </span>
 <span>                    query<span class="op">=</span><span class="st">"parental_napa_vs_DMSO"</span>, source<span class="op">=</span><span class="st">"KEGG"</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmap01-1.png" class="r-plt" alt="A Kegg enrichment map where terms with overlapping genes cluster together." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmap01-1.png" class="r-plt" alt="A Kegg enrichment map where terms with overlapping genes cluster together." width="100%"><p class="caption">
 A Kegg enrichment map where terms with overlapping genes cluster
 together.
 </p>
@@ -635,7 +635,7 @@ description for clarity.</p>
 <span>                    query<span class="op">=</span><span class="st">"parental_napa_vs_DMSO"</span>, </span>
 <span>                    source<span class="op">=</span><span class="st">"TERM_ID"</span>, termIDs<span class="op">=</span><span class="va">termID</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmapTerms-1.png" class="r-plt" alt="An enrichment map showing only the user selected terms." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmapTerms-1.png" class="r-plt" alt="An enrichment map showing only the user selected terms." width="100%"><p class="caption">
 An enrichment map showing only the user selected terms.
 </p>
 </div>
@@ -664,7 +664,7 @@ For example, the default colors can be changed:</p>
 <span><span class="va">graphKegg</span> <span class="op">+</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_colour_continuous.html" class="external-link">scale_color_continuous</a></span><span class="op">(</span>name<span class="op">=</span><span class="st">"P-value adjusted"</span>, low<span class="op">=</span><span class="st">"orange"</span>, </span>
 <span>                                    high<span class="op">=</span><span class="st">"black"</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmap03-1.png" class="r-plt" alt="An enrichment map with personalized colors." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmap03-1.png" class="r-plt" alt="An enrichment map with personalized colors." width="100%"><p class="caption">
 An enrichment map with personalized colors.
 </p>
 </div>
@@ -703,7 +703,7 @@ are linked together by edges.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span>, layout<span class="op">=</span><span class="va">layout_with_fr</span>, vertex.label.cex<span class="op">=</span><span class="fl">0.5</span>, </span>
 <span>        vertex.label.color<span class="op">=</span><span class="st">"black"</span>, vertex.color<span class="op">=</span><span class="st">"lightblue2"</span><span class="op">)</span>   </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph01-1.png" class="r-plt" alt="A Reactome (12 top terms) enrichment map where terms with overlapping  genes cluster together." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph01-1.png" class="r-plt" alt="A Reactome (12 top terms) enrichment map where terms with overlapping  genes cluster together." width="100%"><p class="caption">
 A Reactome (12 top terms) enrichment map where terms with overlapping
 genes cluster together.
 </p>
@@ -726,7 +726,7 @@ selecting the final graph.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span>, layout<span class="op">=</span><span class="va">layout_with_fr</span>, vertex.label.cex<span class="op">=</span><span class="fl">0.5</span>, </span>
 <span>        vertex.label.color<span class="op">=</span><span class="st">"black"</span>, vertex.color<span class="op">=</span><span class="st">"lightblue2"</span><span class="op">)</span>   </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph02-1.png" class="r-plt" alt="An enrichment map with a different seed." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph02-1.png" class="r-plt" alt="An enrichment map with a different seed." width="100%"><p class="caption">
 An enrichment map with a different seed.
 </p>
 </div>
@@ -776,7 +776,7 @@ object.</p>
 <span>    <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_size.html" class="external-link">scale_size_continuous</a></span><span class="op">(</span>range<span class="op">=</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">12</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>    <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_linewidth.html" class="external-link">scale_linewidth_binned</a></span><span class="op">(</span>range<span class="op">=</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1</span>, <span class="fl">3</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/coord_fixed.html" class="external-link">coord_fixed</a></span><span class="op">(</span><span class="op">)</span> </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph03-1.png" class="r-plt" alt="An enrichment map with personalized visualization options." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/runCreateEmapIgraph03-1.png" class="r-plt" alt="An enrichment map with personalized visualization options." width="100%"><p class="caption">
 An enrichment map with personalized visualization options.
 </p>
 </div>
@@ -861,7 +861,7 @@ highlight the similarities and differences between the analyses.</p>
 <span><span class="fu"><a href="../reference/createEnrichMapMultiBasic.html">createEnrichMapMultiBasic</a></span><span class="op">(</span>gostObjectList<span class="op">=</span><span class="va">gostObjectList</span>,</span>
 <span>    queryList<span class="op">=</span><span class="va">queryList</span>, source<span class="op">=</span><span class="st">"KEGG"</span>, removeRoot<span class="op">=</span><span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/emapMulti01-1.png" class="r-plt" alt="An enrichment map containing Kegg enrichment results for 2 different experiments." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMulti01-1.png" class="r-plt" alt="An enrichment map containing Kegg enrichment results for 2 different experiments." width="100%"><p class="caption">
 An enrichment map containing Kegg enrichment results for 2 different
 experiments.
 </p>
@@ -892,7 +892,7 @@ changed:</p>
 <span>                labels<span class="op">=</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"parental"</span>, <span class="st">"rosa"</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
 <span>        <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/theme.html" class="external-link">theme</a></span><span class="op">(</span>legend.title<span class="op">=</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/element.html" class="external-link">element_text</a></span><span class="op">(</span>face<span class="op">=</span><span class="st">"bold"</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <div class="figure">
-<img src="enrichViewNet_files/figure-html/emapMultiCustom-1.png" class="r-plt" alt="An enrichment map using KEGG terms from two enrichment analyses with personalized colors and legend." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiCustom-1.png" class="r-plt" alt="An enrichment map using KEGG terms from two enrichment analyses with personalized colors and legend." width="100%"><p class="caption">
 An enrichment map using KEGG terms from two enrichment analyses with
 personalized colors and legend.
 </p>
@@ -940,7 +940,7 @@ enrichment map to be generate in an <em>igraph</em> format.</p>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://r.igraph.org/" class="external-link">igraph</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/emapMultiAsIgraph01-1.png" class="r-plt" alt="An enrichment map containing GO Molecular Function enrichment results (top 10) for 2 different experiments." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiAsIgraph01-1.png" class="r-plt" alt="An enrichment map containing GO Molecular Function enrichment results (top 10) for 2 different experiments." width="100%"><p class="caption">
 An enrichment map containing GO Molecular Function enrichment results
 (top 10) for 2 different experiments.
 </p>
@@ -995,7 +995,7 @@ of the map.</p>
 <span>            max.overlaps<span class="op">=</span><span class="fl">10</span><span class="op">)</span> <span class="op">+</span></span>
 <span>    <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/coord_fixed.html" class="external-link">coord_fixed</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="figure">
-<img src="enrichViewNet_files/figure-html/emapMultiAsIgraph02-1.png" class="r-plt" alt="An enrichment map using GO Molecular Function terms from two enrichment analyses with personalized colors and legend." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiAsIgraph02-1.png" class="r-plt" alt="An enrichment map using GO Molecular Function terms from two enrichment analyses with personalized colors and legend." width="100%"><p class="caption">
 An enrichment map using GO Molecular Function terms from two enrichment
 analyses with personalized colors and legend.
 </p>
@@ -1097,7 +1097,7 @@ different colors.</p>
 <span><span class="fu"><a href="../reference/createEnrichMapMultiComplex.html">createEnrichMapMultiComplex</a></span><span class="op">(</span>gostObjectList<span class="op">=</span><span class="va">gostObjectList</span>, </span>
 <span>        queryInfo<span class="op">=</span><span class="va">queryInfo</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/emapMultiComplex01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiComplex01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO analysis.
 </p>
@@ -1177,7 +1177,7 @@ treated vs DMSO control</p>
 <span><span class="fu"><a href="../reference/createEnrichMapMultiComplex.html">createEnrichMapMultiComplex</a></span><span class="op">(</span>gostObjectList<span class="op">=</span><span class="va">gostObjectList</span>, </span>
 <span>        queryInfo<span class="op">=</span><span class="va">queryInfo</span><span class="op">)</span></span></code></pre></div>
 <div class="figure">
-<img src="enrichViewNet_files/figure-html/emapMultiCustom2-1.png" class="r-plt" alt="An enrichment map using selected terms related to MAP kinases and interleukin in two different experiments." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiCustom2-1.png" class="r-plt" alt="An enrichment map using selected terms related to MAP kinases and interleukin in two different experiments." width="100%"><p class="caption">
 An enrichment map using selected terms related to MAP kinases and
 interleukin in two different experiments.
 </p>
@@ -1247,7 +1247,7 @@ sources can be drawn in different colors.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span>, layout<span class="op">=</span><span class="va">layout_with_fr</span>, vertex.label.cex<span class="op">=</span><span class="fl">0.5</span>, </span>
 <span>        vertex.label.color<span class="op">=</span><span class="st">"black"</span><span class="op">)</span>   </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/emapMultiComplexIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/emapMultiComplexIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO analysis.
 </p>
@@ -1275,7 +1275,7 @@ final graph.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span>, layout<span class="op">=</span><span class="va">layout_with_fr</span>, vertex.label.cex<span class="op">=</span><span class="fl">0.5</span>, </span>
 <span>        vertex.label.color<span class="op">=</span><span class="st">"black"</span><span class="op">)</span>  </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/changeSeedIgraph02-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis with a different seed." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/changeSeedIgraph02-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO analysis with a different seed." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO analysis with a different seed.
 </p>
@@ -1332,7 +1332,7 @@ object.</p>
 <span>            max.overlaps<span class="op">=</span><span class="fl">10</span><span class="op">)</span> <span class="op">+</span></span>
 <span>    <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/coord_fixed.html" class="external-link">coord_fixed</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/personalizedIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO and parental vs DMSO analyses as a ggplot graph." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/personalizedIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO and parental vs DMSO analyses as a ggplot graph." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO and parental vs DMSO analyses as a ggplot graph.
 </p>
@@ -1406,7 +1406,7 @@ analysis in a <code>igraph</code> format.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">emapGraph</span>, layout<span class="op">=</span><span class="va">layout_with_fr</span>, vertex.label.cex<span class="op">=</span><span class="fl">0.5</span>, </span>
 <span>        vertex.label.color<span class="op">=</span><span class="st">"black"</span><span class="op">)</span>   </span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/createEnrichMapMultiComplexAsIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO, and parenteal vs DMSO analyses." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/createEnrichMapMultiComplexAsIgraph01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO, and parenteal vs DMSO analyses." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO, and parenteal vs DMSO analyses.
 </p>
@@ -1511,7 +1511,7 @@ object.</p>
 <span>            max.overlaps<span class="op">=</span><span class="fl">10</span><span class="op">)</span> <span class="op">+</span></span>
 <span>    <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/coord_fixed.html" class="external-link">coord_fixed</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <div class="figure" style="text-align: center">
-<img src="enrichViewNet_files/figure-html/personalized01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO and parental vs DMSO analyses as a ggplot graph." width="700"><p class="caption">
+<img src="enrichViewNet_files/figure-html/personalized01-1.png" class="r-plt" alt="An enrichment map containing Kegg and Reactome results from the rosa Napa vs DMSO and parental vs DMSO analyses as a ggplot graph." width="100%"><p class="caption">
 An enrichment map containing Kegg and Reactome results from the rosa
 Napa vs DMSO and parental vs DMSO analyses as a ggplot graph.
 </p>
