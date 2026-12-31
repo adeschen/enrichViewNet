@@ -32,8 +32,8 @@ be passed through the \code{termIDs} parameter. The possible sources are
 "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-and "WP" for WikiPathways.}
+miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+"HP" for Human phenotype ontology and "WP" for WikiPathways.}
 
 \item{termIDs}{a \code{vector} of \code{character} strings that contains 
 the term IDs retained for the creation of the network. This parameter is 

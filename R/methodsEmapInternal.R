@@ -22,8 +22,8 @@
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways. 
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
 #' 
 #' @param termIDs a \code{vector} of \code{character} strings that contains 
 #' the term IDs retained for the creation of the network. This parameter is 
@@ -134,8 +134,8 @@ validateCreateEnrichMapArguments <- function(gostObject, query, source,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways. 
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
 #' 
 #' @param termIDs a \code{vector} of \code{character} strings that contains 
 #' the term IDs retained for the creation of the network. This parameter is 
@@ -256,8 +256,8 @@ validateCreateEnrichMapAsIgraphArg <- function(gostObject, query, source,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways. 
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
 #' 
 #' @param termIDs a \code{vector} of \code{character} strings that contains 
 #' the term IDs retained for the creation of the network. This parameter is 
@@ -437,8 +437,8 @@ validateCreateEnrichMapMultiBasicAsIgraphArgs <- function(gostObjectList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways. 
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
 #' 
 #' @param termIDs a \code{vector} of \code{character} strings that contains 
 #' the term IDs retained for the creation of the network. This parameter is 
@@ -561,8 +561,8 @@ validateCreateEnrichMapMultiBasicGOSTArgs <- function(gostObjectList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
@@ -659,8 +659,8 @@ validateCreateEnrichMapMultiComplexArg <- function(gostObjectList, queryInfo,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
@@ -758,8 +758,8 @@ validateCreateEnrichMapMultiComplexAsIgraphArg <- function(gostObjectList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways.  }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
@@ -867,8 +867,8 @@ validateCreateEnrichMapMultiComplexGostPartOne <- function(gostObjectList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
