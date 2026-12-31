@@ -23,8 +23,9 @@
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID".
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID".
 #' 
 #' @param removeRoot a \code{logical} that specified if the root terms of 
 #' the selected source should be removed (when present). Default: \code{TRUE}.
@@ -151,8 +152,9 @@ createEnrichMap <- function(gostObject, query, source=c("TERM_ID", "GO:MF",
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID".
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID".
 #' 
 #' @param removeRoot a \code{logical} that specified if the root terms of 
 #' the selected source should be removed (when present). Default: \code{TRUE}.
@@ -291,8 +293,9 @@ createEnrichMapAsIgraph <- function(gostObject, query, source=c("TERM_ID",
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID".
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID".
 #' 
 #' @param removeRoot a \code{logical} that specified if the root terms of 
 #' the selected source should be removed (when present). Default: \code{TRUE}.
@@ -430,8 +433,9 @@ createEnrichMapMultiBasic <- function(gostObjectList, queryList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID".
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID".
 #' 
 #' @param removeRoot a \code{logical} that specified if the root terms of 
 #' the selected source should be removed (when present). Default: \code{TRUE}.
@@ -608,8 +612,9 @@ createEnrichMapMultiBasicAsIgraph <- function(gostObjectList, queryList,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID". }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
@@ -768,8 +773,9 @@ createEnrichMapMultiComplex <- function(gostObjectList, queryInfo,
 #' "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene Ontology  
 #' Cellular Component, "GO:MF" for Gene Ontology Molecular Function, 
 #' "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC, "MIRNA" for 
-#' miRTarBase, "CORUM" for CORUM database, "HP" for Human phenotype ontology
-#' and "WP" for WikiPathways.  Default: "TERM_ID". }
+#' miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for CORUM database, 
+#' "HP" for Human phenotype ontology and "WP" for WikiPathways. 
+#' Default: "TERM_ID". }
 #' \item{\code{removeRoot}: a \code{logical} that specified if the root terms 
 #' of the selected source should be removed (when present). }
 #' \item{\code{termIDs}: a \code{character} strings that contains the
