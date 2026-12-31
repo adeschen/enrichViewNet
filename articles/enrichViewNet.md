@@ -9,7 +9,7 @@
 \[aut\] (ORCID: <https://orcid.org/0000-0002-3973-025X>), Alexander
 Krasnitz \[aut\], David A. Tuveson \[aut\] (ORCID:
 <https://orcid.org/0000-0002-8017-2712>)\
-**Version**: 1.9.4\
+**Version**: 1.13.0\
 **Compiled date**: 2026-12-31\
 **License**: Artistic-2.0\
 
@@ -1599,9 +1599,9 @@ was compiled:
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] scatterpie_0.2.6    ggrepel_0.9.8       ggtangle_0.1.7     
-    ## [4] igraph_2.3.4        ggplot2_4.0.5       gprofiler2_0.2.4   
-    ## [7] enrichViewNet_1.9.4 knitr_1.53          BiocStyle_2.43.3   
+    ## [1] scatterpie_0.2.6     ggrepel_0.9.8        ggtangle_0.1.7      
+    ## [4] igraph_2.3.4         ggplot2_4.0.5        gprofiler2_0.2.4    
+    ## [7] enrichViewNet_1.13.0 knitr_1.53           BiocStyle_2.43.3    
     ## 
     ## loaded via a namespace (and not attached):
     ##   [1] RColorBrewer_1.1-3      jsonlite_2.1.0          tidydr_0.0.7           
