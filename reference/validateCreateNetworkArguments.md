@@ -37,9 +37,8 @@ validateCreateNetworkArguments(
   "GO:BP" for Gene Ontology Biological Process, "GO:CC" for Gene
   Ontology Cellular Component, "GO:MF" for Gene Ontology Molecular
   Function, "KEGG" for Kegg, "REAC" for Reactome, "TF" for TRANSFAC,
-  "MIRNA" for miRTarBase, "HPA" for Human Protein Atlas, "CORUM" for
-  CORUM database, "HP" for Human phenotype ontology and "WP" for
-  WikiPathways.
+  "MIRNA" for miRTarBase, "CORUM" for CORUM database, "HP" for Human
+  phenotype ontology and "WP" for WikiPathways.
 
 - termIDs:
 
