@@ -1561,6 +1561,13 @@ AACR.
 Robert L. Faure is also supported by the National Sciences Engineering
 Research Council of Canada (NSERCC): 155751-1501.
 
+The package was designed and implemented by the authors. Claude
+(Anthropic) was used as an AI assistant only after the package had been
+implemented and released, to help review the existing code and improve
+its documentation and bug fixes. All suggested changes were reviewed and
+validated by the authors, who remain responsible for the content of the
+package.
+
 \
 \
 
