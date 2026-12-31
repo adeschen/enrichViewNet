@@ -7,8 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>From functional enrichment results to biological networks • enrichViewNet</title>
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
+<link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><link href="../extra.css" rel="stylesheet">
 <meta property="og:title" content="From functional enrichment results to biological networks">
@@ -67,12 +67,12 @@ Deschênes, Pascal Belleau, Robert L Faure and Maria J Fernandes</h4>
 [aut] (ORCID: <a href="https://orcid.org/0000-0003-1798-4723" class="external-link uri">https://orcid.org/0000-0003-1798-4723</a>), Maria J.
 Fernandes [aut] (ORCID: <a href="https://orcid.org/0000-0002-3973-025X" class="external-link uri">https://orcid.org/0000-0002-3973-025X</a>), Alexander
 Krasnitz [aut], David A. Tuveson [aut] (ORCID: <a href="https://orcid.org/0000-0002-8017-2712" class="external-link uri">https://orcid.org/0000-0002-8017-2712</a>)<br><strong>Version</strong>: 1.9.4<br><strong>Compiled date</strong>:
-2026-04-24<br><strong>License</strong>: Artistic-2.0<br></p>
+2026-12-31<br><strong>License</strong>: Artistic-2.0<br></p>
 <div class="section level2">
 <h2 id="licensing">Licensing<a class="anchor" aria-label="anchor" href="#licensing"></a>
 </h2>
-<p>The <em><a href="https://bioconductor.org/packages/3.23/enrichViewNet" class="external-link">enrichViewNet</a></em>
-package and the underlying <em><a href="https://bioconductor.org/packages/3.23/enrichViewNet" class="external-link">enrichViewNet</a></em>
+<p>The <em><a href="https://bioconductor.org/packages/3.25/enrichViewNet" class="external-link">enrichViewNet</a></em>
+package and the underlying <em><a href="https://bioconductor.org/packages/3.25/enrichViewNet" class="external-link">enrichViewNet</a></em>
 code are distributed under the Artistic license 2.0. You are free to use
 and redistribute this software.</p>
 <p><br><br></p>
@@ -747,7 +747,7 @@ object.</p>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://ggrepel.slowkow.com/" class="external-link">ggrepel</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co">## Create network for all Reactome terms</span></span>
-<span><span class="co">## Minimum similarity to have a edge is set to 0.4</span></span>
+<span><span class="co">## Minimum similarity to have an edge is set to 0.4</span></span>
 <span><span class="co">## Only the top 15 terms with the bestp-values are shown </span></span>
 <span><span class="va">graphReac</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/createEnrichMapAsIgraph.html">createEnrichMapAsIgraph</a></span><span class="op">(</span>gostObject<span class="op">=</span><span class="va">parentalNapaVsDMSOEnrichment</span>, </span>
 <span>                    query<span class="op">=</span><span class="st">"parental_napa_vs_DMSO"</span>, similarityCutOff<span class="op">=</span><span class="fl">0.4</span>,</span>
@@ -1549,7 +1549,7 @@ Engineering Research Council of Canada (NSERCC): 155751-1501.</p>
 </h2>
 <p>Here is the output of sessionInfo() on the system on which this
 document was compiled:</p>
-<pre><code><span><span class="co">## R Under development (unstable) (2026-04-23 r89955)</span></span>
+<pre><code><span><span class="co">## R Under development (unstable) (2026-12-29 r91195)</span></span>
 <span><span class="co">## Platform: x86_64-pc-linux-gnu</span></span>
 <span><span class="co">## Running under: Ubuntu 24.04.4 LTS</span></span>
 <span><span class="co">## </span></span>
@@ -1572,54 +1572,54 @@ document was compiled:</p>
 <span><span class="co">## [1] stats     graphics  grDevices utils     datasets  methods   base     </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## other attached packages:</span></span>
-<span><span class="co">## [1] scatterpie_0.2.6    ggrepel_0.9.8       ggtangle_0.1.2     </span></span>
-<span><span class="co">## [4] igraph_2.3.0        ggplot2_4.0.3       gprofiler2_0.2.4   </span></span>
-<span><span class="co">## [7] enrichViewNet_1.9.4 knitr_1.51          BiocStyle_2.39.0   </span></span>
+<span><span class="co">## [1] scatterpie_0.2.6    ggrepel_0.9.8       ggtangle_0.1.7     </span></span>
+<span><span class="co">## [4] igraph_2.3.4        ggplot2_4.0.5       gprofiler2_0.2.4   </span></span>
+<span><span class="co">## [7] enrichViewNet_1.9.4 knitr_1.53          BiocStyle_2.43.3   </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## loaded via a namespace (and not attached):</span></span>
-<span><span class="co">##   [1] RColorBrewer_1.1-3      jsonlite_2.0.0          tidydr_0.0.6           </span></span>
-<span><span class="co">##   [4] magrittr_2.0.5          farver_2.1.2            rmarkdown_2.31         </span></span>
-<span><span class="co">##   [7] fs_2.1.0                ragg_1.5.2              vctrs_0.7.3            </span></span>
-<span><span class="co">##  [10] memoise_2.0.1           RCurl_1.98-1.18         ggtree_4.1.2           </span></span>
-<span><span class="co">##  [13] base64enc_0.1-6         htmltools_0.5.9         curl_7.1.0             </span></span>
-<span><span class="co">##  [16] gridGraphics_0.5-1      strex_2.0.1             sass_0.4.10            </span></span>
-<span><span class="co">##  [19] KernSmooth_2.23-26      bslib_0.10.0            htmlwidgets_1.6.4      </span></span>
-<span><span class="co">##  [22] desc_1.4.3              plyr_1.8.9              plotly_4.12.0          </span></span>
-<span><span class="co">##  [25] cachem_1.1.0            uuid_1.2-2              lifecycle_1.0.5        </span></span>
-<span><span class="co">##  [28] pkgconfig_2.0.3         R6_2.6.1                fastmap_1.2.0          </span></span>
-<span><span class="co">##  [31] digest_0.6.39           aplot_0.2.9             enrichplot_1.31.5      </span></span>
-<span><span class="co">##  [34] ggnewscale_0.5.2        patchwork_1.3.2         AnnotationDbi_1.73.1   </span></span>
-<span><span class="co">##  [37] S4Vectors_0.49.2        textshaping_1.0.5       RSQLite_2.4.6          </span></span>
-<span><span class="co">##  [40] base64url_1.4           labeling_0.4.3          RJSONIO_2.0.0          </span></span>
-<span><span class="co">##  [43] httr_1.4.8              polyclip_1.10-7         compiler_4.7.0         </span></span>
-<span><span class="co">##  [46] bit64_4.8.0             fontquiver_0.2.1        withr_3.0.2            </span></span>
-<span><span class="co">##  [49] S7_0.2.2                backports_1.5.1         RCy3_2.31.1            </span></span>
-<span><span class="co">##  [52] DBI_1.3.0               ggforce_0.5.0           gplots_3.3.0           </span></span>
-<span><span class="co">##  [55] MASS_7.3-65             rappdirs_0.3.4          gtools_3.9.5           </span></span>
-<span><span class="co">##  [58] caTools_1.18.3          tools_4.7.0             otel_0.2.0             </span></span>
-<span><span class="co">##  [61] ape_5.8-1               glue_1.8.1              nlme_3.1-169           </span></span>
-<span><span class="co">##  [64] GOSemSim_2.37.2         grid_4.7.0              checkmate_2.3.4        </span></span>
-<span><span class="co">##  [67] pbdZMQ_0.3-14           cluster_2.1.8.2         reshape2_1.4.5         </span></span>
-<span><span class="co">##  [70] generics_0.1.4          gtable_0.3.6            tidyr_1.3.2            </span></span>
-<span><span class="co">##  [73] data.table_1.18.2.1     XVector_0.51.0          BiocGenerics_0.57.1    </span></span>
-<span><span class="co">##  [76] pillar_1.11.1           stringr_1.6.0           yulab.utils_0.2.4      </span></span>
-<span><span class="co">##  [79] IRdisplay_1.1           dplyr_1.2.1             tweenr_2.0.3           </span></span>
-<span><span class="co">##  [82] treeio_1.35.0           lattice_0.22-9          bit_4.6.0              </span></span>
-<span><span class="co">##  [85] tidyselect_1.2.1        fontLiberation_0.1.0    GO.db_3.23.1           </span></span>
-<span><span class="co">##  [88] Biostrings_2.79.5       fontBitstreamVera_0.1.1 bookdown_0.46          </span></span>
-<span><span class="co">##  [91] IRanges_2.45.0          Seqinfo_1.1.0           stats4_4.7.0           </span></span>
-<span><span class="co">##  [94] xfun_0.57               Biobase_2.71.0          stringi_1.8.7          </span></span>
-<span><span class="co">##  [97] lazyeval_0.2.3          ggfun_0.2.0             yaml_2.3.12            </span></span>
-<span><span class="co">## [100] evaluate_1.0.5          gdtools_0.5.0           tibble_3.3.1           </span></span>
-<span><span class="co">## [103] BiocManager_1.30.27     graph_1.89.1            ggplotify_0.1.3        </span></span>
-<span><span class="co">## [106] cli_3.6.6               IRkernel_1.3.2          systemfonts_1.3.2      </span></span>
-<span><span class="co">## [109] repr_1.1.7              jquerylib_0.1.4         Rcpp_1.1.1-1           </span></span>
-<span><span class="co">## [112] png_0.1-9               XML_3.99-0.23           parallel_4.7.0         </span></span>
-<span><span class="co">## [115] pkgdown_2.2.0           blob_1.3.0              DOSE_4.5.1             </span></span>
-<span><span class="co">## [118] bitops_1.0-9            viridisLite_0.4.3       tidytree_0.4.7         </span></span>
-<span><span class="co">## [121] ggiraph_0.9.6           enrichit_0.1.4          scales_1.4.0           </span></span>
-<span><span class="co">## [124] purrr_1.2.2             crayon_1.5.3            rlang_1.2.0            </span></span>
-<span><span class="co">## [127] KEGGREST_1.51.1</span></span></code></pre>
+<span><span class="co">##   [1] RColorBrewer_1.1-3      jsonlite_2.1.0          tidydr_0.0.7           </span></span>
+<span><span class="co">##   [4] magrittr_2.0.5          farver_2.1.2            rmarkdown_2.33         </span></span>
+<span><span class="co">##   [7] fs_2.1.0                ragg_1.6.0              vctrs_0.7.4            </span></span>
+<span><span class="co">##  [10] memoise_2.0.1           RCurl_1.98-1.20         ggtree_4.5.1           </span></span>
+<span><span class="co">##  [13] base64enc_0.1-6         htmltools_0.5.9         BiocBaseUtils_1.17.0   </span></span>
+<span><span class="co">##  [16] curl_8.3.0              gridGraphics_0.5-1      strex_2.1.0            </span></span>
+<span><span class="co">##  [19] sass_0.5.0              KernSmooth_2.23-27      bslib_0.12.0           </span></span>
+<span><span class="co">##  [22] htmlwidgets_1.6.4       desc_1.4.3              plyr_1.8.9             </span></span>
+<span><span class="co">##  [25] plotly_4.12.1           cachem_1.1.0            uuid_1.2-2             </span></span>
+<span><span class="co">##  [28] lifecycle_1.0.5         pkgconfig_2.0.3         Matrix_1.7-8           </span></span>
+<span><span class="co">##  [31] R6_2.6.1                fastmap_1.2.0           digest_0.6.39          </span></span>
+<span><span class="co">##  [34] treelayout_0.1.2        aplot_0.3.2             enrichplot_2.1.2       </span></span>
+<span><span class="co">##  [37] ggnewscale_0.5.2        patchwork_1.3.2         AnnotationDbi_1.77.1   </span></span>
+<span><span class="co">##  [40] S4Vectors_0.53.2        textshaping_1.1.0       RSQLite_3.54.1         </span></span>
+<span><span class="co">##  [43] base64url_1.4           labeling_0.4.3          RJSONIO_2.0.5          </span></span>
+<span><span class="co">##  [46] httr_1.4.9              polyclip_1.10-7         compiler_4.7.0         </span></span>
+<span><span class="co">##  [49] bit64_4.8.6             fontquiver_0.2.1        withr_3.0.3            </span></span>
+<span><span class="co">##  [52] S7_1.0.1                backports_1.5.1         RCy3_2.35.0            </span></span>
+<span><span class="co">##  [55] DBI_1.4.0               ggforce_0.6.0           gplots_3.3.0           </span></span>
+<span><span class="co">##  [58] MASS_7.3-66             gtools_3.9.5            caTools_1.18.5         </span></span>
+<span><span class="co">##  [61] tools_4.7.0             otel_0.3.0              ape_5.8-1              </span></span>
+<span><span class="co">##  [64] glue_1.8.1              nlme_3.1-173            GOSemSim_2.41.0        </span></span>
+<span><span class="co">##  [67] grid_4.7.0              checkmate_2.3.4         pbdZMQ_0.3-14          </span></span>
+<span><span class="co">##  [70] cluster_2.1.8.3         reshape2_1.4.5          generics_0.1.4         </span></span>
+<span><span class="co">##  [73] gtable_0.3.6            tidyr_1.3.2             data.table_1.18.6.1    </span></span>
+<span><span class="co">##  [76] XVector_0.55.0          BiocGenerics_0.61.1     pillar_1.11.1          </span></span>
+<span><span class="co">##  [79] stringr_1.6.0           yulab.utils_0.2.7       IRdisplay_1.1          </span></span>
+<span><span class="co">##  [82] dplyr_1.2.1             tweenr_2.0.3            treeio_1.39.1          </span></span>
+<span><span class="co">##  [85] lattice_0.23-1          bit_4.6.0               tidyselect_1.2.1       </span></span>
+<span><span class="co">##  [88] fontLiberation_0.1.0    GO.db_3.24.0            Biostrings_2.83.1      </span></span>
+<span><span class="co">##  [91] fontBitstreamVera_0.1.1 bookdown_0.48           IRanges_2.49.0         </span></span>
+<span><span class="co">##  [94] Seqinfo_1.5.0           stats4_4.7.0            xfun_0.64              </span></span>
+<span><span class="co">##  [97] Biobase_2.75.1          stringi_1.8.9           lazyeval_0.2.3         </span></span>
+<span><span class="co">## [100] ggfun_0.2.3             yaml_2.3.12             evaluate_1.0.5         </span></span>
+<span><span class="co">## [103] gdtools_0.6.1           tibble_3.3.1            BiocManager_1.30.28    </span></span>
+<span><span class="co">## [106] graph_1.93.0            ggplotify_0.1.4         cli_3.6.6              </span></span>
+<span><span class="co">## [109] IRkernel_1.3.2          systemfonts_1.3.6       repr_1.1.7             </span></span>
+<span><span class="co">## [112] jquerylib_0.1.4         Rcpp_1.1.2              png_0.1-9              </span></span>
+<span><span class="co">## [115] XML_3.99-0.25           parallel_4.7.0          pkgdown_2.2.0          </span></span>
+<span><span class="co">## [118] blob_1.3.0              DOSE_4.9.0              bitops_1.1-0           </span></span>
+<span><span class="co">## [121] viridisLite_0.4.3       tidytree_0.5.0          ggiraph_0.9.9          </span></span>
+<span><span class="co">## [124] enrichit_0.2.8          scales_1.4.0            purrr_1.3.0            </span></span>
+<span><span class="co">## [127] crayon_1.5.3            rlang_1.3.0             KEGGREST_1.55.0</span></span></code></pre>
 <p><br><br></p>
 </div>
 <div class="section level2">
